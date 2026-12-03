@@ -30,3 +30,4 @@ and control pipeline. Our planned pipeline is:
 Recommended trimming programs:
 - Trimmomatic
 - Scythe
+TODO: ask sequencing center about adapters
